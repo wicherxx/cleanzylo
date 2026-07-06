@@ -1,0 +1,61 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "articles"
+    label: "Articles"
+    files:
+      - file: "content/articles.json"
+        label: "All Articles"
+        name: "articles"
+        fields:
+          - label: "Articles"
+            name: "articles"
+            widget: "list"
+            summary: "{{title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "URL Slug", name: "slug", widget: "string", hint: "No spaces, e.g. office-cleaning-tips. Used in the article link." }
+              - { label: "Date", name: "date", widget: "datetime" }
+              - { label: "Cover Image", name: "cover_image", widget: "image", required: false }
+              - { label: "Short Excerpt", name: "excerpt", widget: "text", hint: "1-2 sentences shown on the articles list page." }
+              - { label: "Article Body", name: "body", widget: "markdown" }
+
+  - name: "videos"
+    label: "Videos"
+    files:
+      - file: "content/videos.json"
+        label: "All Videos"
+        name: "videos"
+        fields:
+          - label: "Videos"
+            name: "videos"
+            widget: "list"
+            summary: "{{title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "YouTube Link", name: "youtube_url", widget: "string", hint: "Paste the full YouTube video URL." }
+              - { label: "Description", name: "description", widget: "text", required: false }
+
+  - name: "reviews"
+    label: "Customer Reviews"
+    files:
+      - file: "content/reviews.json"
+        label: "All Reviews"
+        name: "reviews"
+        fields:
+          - label: "Reviews"
+            name: "reviews"
+            widget: "list"
+            summary: "{{name}}"
+            fields:
+              - { label: "Customer Name", name: "name", widget: "string" }
+              - { label: "Company / Role", name: "role", widget: "string", required: false }
+              - { label: "Rating (1-5)", name: "rating", widget: "number", value_type: "int", min: 1, max: 5, default: 5 }
+              - { label: "Review Text", name: "quote", widget: "text" }

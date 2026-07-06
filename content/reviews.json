@@ -1,0 +1,22 @@
+{
+  "reviews": [
+    {
+      "name": "Nadeesha Perera",
+      "role": "Operations Manager, Corporate Office",
+      "rating": 5,
+      "quote": "Zylo turned our office turnover around completely — spotless every morning, and the team is genuinely a pleasure to work with."
+    },
+    {
+      "name": "Ruwan Fernando",
+      "role": "Facilities Head, Hotel Group",
+      "rating": 5,
+      "quote": "Reliable, thorough, and always on time. Our housekeeping standards have never been this consistent."
+    },
+    {
+      "name": "Ishara De Silva",
+      "role": "Administrator, Healthcare Clinic",
+      "rating": 5,
+      "quote": "Hygiene is non-negotiable for us, and Zylo's team takes it seriously. Highly recommend for any healthcare facility."
+    }
+  ]
+}
